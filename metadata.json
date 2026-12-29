@@ -1,0 +1,6 @@
+{
+  "name": "Gaple Nusantara",
+  "description": "Permainan domino dan gaple klasik Indonesia di browser dengan papan ular otomatis, tiga lawan AI cerdas, mode Gaple 4 pemain dan Domino Tarik 2 pemain.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
